@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "299e7bf4-b8af-4c85-89bd-6fdc7a8d5ef3")
+		(uuid "55bdac1a-8b29-46f4-b57d-fa7f5ebd9615")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e43de1b1-1064-4c15-84c5-97a91b019fa6")
+		(uuid "2fb858ee-2fd4-490d-9cbe-987f298fd3a1")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f2d3afd2-e5b6-4004-a897-47e7a9b4934a")
+		(uuid "0198bc48-9d81-494d-b908-f2e776f76ea9")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2f6c5cf1-d5c5-47cc-8d8a-8660f7a18d52")
+		(uuid "eb09a9dc-cfa7-4094-bed5-8dd14bb16269")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8fd8174e-9769-4386-8cd3-4d3cf61d19a6")
+		(uuid "06d5dbbe-59a0-449c-8184-8426c96e3be6")
 	)
 	(fp_line
 		(start -9.25 4)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d10f362b-7e99-4693-9aeb-7c23b1605c81")
+		(uuid "363c75c1-87c3-4b75-b890-5f8fcc758451")
 	)
 	(fp_line
 		(start -9.25 4)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2c971bc9-23c8-422f-872e-72522a518f3d")
+		(uuid "cdbead64-5e81-45b8-aa59-17c37fc44fb4")
 	)
 	(fp_line
 		(start 9.25 4)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ec74c611-e951-4085-abe1-4a9bbb318e4f")
+		(uuid "20c5fe85-916d-49d5-9b5b-31698fa1ff69")
 	)
 	(pad "1" thru_hole circle
 		(at -7.5 0)
@@ -103,7 +103,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "d6638e21-85a6-4b53-893a-66d6b6d33313")
+		(uuid "4aea3553-cedc-44f2-a5c8-39bf63cd6ee9")
 	)
 	(pad "2" thru_hole circle
 		(at 7.5 0)
@@ -112,10 +112,10 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "abe6e7fb-5161-4c4f-8726-88c75dbf2940")
+		(uuid "b3a112fc-a820-447d-964d-2b14a1930e80")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/3D/Cap CBB 15mm.STEP"
+	(model "${KICAD10_3DMODEL_DIR}/Cap CBB 15mm.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

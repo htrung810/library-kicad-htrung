@@ -3,36 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(property "Reference" "REF**"
-		(at 0 -0.5 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "03f4a245-44c2-43aa-908b-1ae6b1888b1e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "Value" "Fuse 5*20 mm"
-		(at 0 1 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "9bb3bc5e-bde1-4d76-b0d9-8f7edfd29b23")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c35014bc-f751-492e-aa03-7f70cc59d086")
+		(uuid "b317080e-aaa1-45ef-8575-55fe3554fe8a")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +21,31 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d40280de-863b-4917-a62c-d8774695b0cb")
+		(uuid "6a659331-2494-4831-ba0d-9bc9324b6b04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e050a8b1-66d3-4952-8464-22df4411b6ad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Fuse 5*20 mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cc2a9e09-0129-4307-9e6b-47ec07169e3b")
 		(effects
 			(font
 				(size 1 1)
@@ -62,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ae31018b-63ad-444b-b968-89c6da556ff9")
+		(uuid "b699de68-078e-4d5a-9298-57923cde6de6")
 	)
 	(fp_line
 		(start -10.7442 2.734)
@@ -72,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8bf25e13-0908-4739-a716-c901905c9ffa")
+		(uuid "84c1047e-c111-41e8-8f8c-8cb86a5b32b9")
 	)
 	(fp_line
 		(start 10.7442 -2.6)
@@ -82,7 +82,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "db27098d-8aa8-456b-9bd0-1757c3bf9ce6")
+		(uuid "f5fd7271-b3ab-4a88-bdcc-131b4f73bfbc")
 	)
 	(fp_line
 		(start 10.7442 2.734)
@@ -92,7 +92,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "dca34a2b-b4de-4ebe-9f9c-0284b976b9c5")
+		(uuid "c475474f-d143-43b1-9d62-884a8abf4318")
 	)
 	(fp_line
 		(start -14.6 -1.11645)
@@ -102,7 +102,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "35240b34-3a43-4b80-9c13-ec30e195432e")
+		(uuid "de09391a-54c6-43c1-9144-4dee4cb9eedd")
 	)
 	(fp_line
 		(start -14.6 1.25045)
@@ -112,7 +112,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "0898bc2c-8750-4ec3-97ee-398b46af70bd")
+		(uuid "7d080d34-3e63-4698-ac5d-9ec4a0fc8d16")
 	)
 	(fp_line
 		(start -14.6 1.25045)
@@ -122,7 +122,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f8d03da5-e248-4325-8eaf-c59c88e1b406")
+		(uuid "877e4afc-307c-4bd9-97b0-179101efa9e2")
 	)
 	(fp_line
 		(start -10.9942 -2.85)
@@ -132,7 +132,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "241d74e3-3d70-41de-8362-cd16af4cfa94")
+		(uuid "4609e605-5885-4b03-b02f-8c05aa4cf0e4")
 	)
 	(fp_line
 		(start -10.9942 -2.85)
@@ -142,7 +142,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3a8328c7-6038-4fb8-a1e4-a00ba7281b94")
+		(uuid "fd538a68-c0ba-4c83-a733-43634389dc08")
 	)
 	(fp_line
 		(start -10.9942 2.984)
@@ -152,7 +152,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8848ccbb-796c-4b2a-80c8-3ad02d6372cb")
+		(uuid "3c2334f2-357f-4db7-a0a4-5a0a3c3ebc8e")
 	)
 	(fp_line
 		(start 10.9942 -2.85)
@@ -162,7 +162,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "6e2c9673-fdc6-40c2-ae0f-7197dec84d66")
+		(uuid "c8b2bf48-8b85-461c-983a-e26a14464ad8")
 	)
 	(fp_line
 		(start 10.9942 2.984)
@@ -172,7 +172,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "ed9987c8-c9db-4868-8eec-14a90d4f3f4f")
+		(uuid "6d099627-a58b-41f9-966e-97360173748e")
 	)
 	(fp_line
 		(start 10.9942 2.984)
@@ -182,7 +182,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "992854fe-52c7-4fb5-b406-c0df2a71c98f")
+		(uuid "b57fbd38-7b3d-4456-bb5c-d2fceda49945")
 	)
 	(fp_line
 		(start 14.6 -1.11645)
@@ -192,7 +192,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8b778ccd-05fb-4770-ba96-89f069584429")
+		(uuid "9d3cce53-c977-4b12-a44a-7959be58bd22")
 	)
 	(fp_line
 		(start 14.6 -1.11645)
@@ -202,7 +202,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d9163039-5596-4b93-90db-a0eb99f18b79")
+		(uuid "0dc6cdd4-80c9-4454-9cc5-f84234d4df16")
 	)
 	(fp_line
 		(start 14.6 1.25045)
@@ -212,7 +212,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "fa20248c-9e59-4acd-9441-690a3b8e30e0")
+		(uuid "3c6cbc6b-4439-4fa7-a8ca-515598920dba")
 	)
 	(fp_line
 		(start -10.7442 -2.6)
@@ -222,7 +222,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "85062447-4cae-465c-88b3-58928ba11c9c")
+		(uuid "1ffa9632-a109-4d9d-8f8e-7ecb6d433a1b")
 	)
 	(fp_line
 		(start -10.7442 2.734)
@@ -232,7 +232,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b6bfeb41-0485-4b72-a185-94eebbafd518")
+		(uuid "6f369e91-638f-4856-a14f-c45c6fb276de")
 	)
 	(fp_line
 		(start 10.7442 -2.6)
@@ -242,7 +242,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "cc6524d0-ef90-4816-bae8-ccd8d2249185")
+		(uuid "61f60da4-452b-4df2-ac16-182724096403")
 	)
 	(fp_line
 		(start 10.7442 2.734)
@@ -252,13 +252,13 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "eb1590ee-5fa5-4156-830a-af9cfeddde28")
+		(uuid "da485169-5e2f-4cf1-a783-064a0f49ad85")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "bf0bc153-ac3b-4f57-bf07-6b8167b9b03f")
+		(uuid "df4497df-49aa-49bc-89c0-0a2bc8ea5af2")
 		(effects
 			(font
 				(size 1 1)
@@ -273,7 +273,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "ecf5b1fb-5148-4e61-9c27-ed8f1ef66231")
+		(uuid "a03a69ad-d362-456a-aace-cf585b83ba09")
 	)
 	(pad "2" thru_hole circle
 		(at 13.3 0.067)
@@ -282,10 +282,10 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "b0407748-9ee5-47cd-b4a6-c19a873dd7de")
+		(uuid "a7ffb540-5816-47f8-b183-272f41e80817")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/3D/Fuse 5-20.step"
+	(model "${KICAD10_3DMODEL_DIR}/Fuse 5-20.step"
 		(offset
 			(xyz 5.5 0 3.5)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at -0.0044 -1.699 0)
 		(layer "F.SilkS")
-		(uuid "3cf5a677-d375-4e54-9b38-62e2703464ba")
+		(uuid "e3f745fd-8e80-4b82-ab9e-f92d3a074ee5")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "Ferrite bead 0805"
 		(at -0.0044 1.7044 0)
 		(layer "F.Fab")
-		(uuid "b872472b-70ed-4b4f-990f-c385ea893393")
+		(uuid "716af8b3-6489-4b87-8eeb-f4ad0021f236")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f192ba15-2c99-4a2e-b504-cf16964afbcf")
+		(uuid "efed6f92-0294-4349-b8c2-9df4b60bfd2d")
 		(effects
 			(font
 				(size 1 1)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "70282542-927e-4faf-9e59-205519fd447e")
+		(uuid "82e00e9c-3df3-4edc-9b75-03b6c5338df6")
 		(effects
 			(font
 				(size 1 1)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "156e12e0-3395-4b6d-808d-f6ff8af5d7c1")
+		(uuid "8ffd17b2-f3a3-4ae1-b96e-6319a156aaf3")
 	)
 	(fp_line
 		(start -1.7544 0.9044)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "aafa83bb-dbc1-4558-a5ad-9de34763e5e0")
+		(uuid "2a902e99-276f-418d-8494-c3e4a75ff8e4")
 	)
 	(fp_line
 		(start -0.2288 -0.6858)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e8197869-8c84-49a2-9d4f-c22c2c4616d2")
+		(uuid "9f7faab8-97bd-418b-b4b7-fd2c2caeebec")
 	)
 	(fp_line
 		(start -0.2288 0.6858)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2c7fb0b1-3ccf-49d6-ada6-8e4c347c1409")
+		(uuid "6f40a1fd-b2e0-4337-8ba9-d68ddf455a8a")
 	)
 	(fp_line
 		(start 0.4038 -0.899)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4c6075be-3896-43b1-a797-0891d2aaa234")
+		(uuid "64f6ebfa-673a-478d-b316-3572db2b00c8")
 	)
 	(fp_line
 		(start 0.4038 0.9044)
@@ -108,19 +108,19 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b421b5a7-f057-4251-86e9-63f45217deb2")
+		(uuid "70588452-c63f-40fa-a9be-63fbdcd0f210")
 	)
 	(pad "1" smd rect
 		(at -0.95 0)
 		(size 1.2 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "5995185c-97e3-4ad6-a7b0-d73f1c2219fd")
+		(uuid "10e80ee7-239a-4804-b495-e92cb84039ec")
 	)
 	(pad "2" smd rect
 		(at 0.95 0)
 		(size 1.2 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "e68b2071-8c75-4c13-97f1-a78f4cb120da")
+		(uuid "961fe919-f253-4a29-a8e3-e95d04938d05")
 	)
 	(embedded_fonts no)
 	(embedded_files
@@ -517,15 +517,15 @@
 			(checksum "6F7D86143AEF8B348FDA37366D99986A")
 		)
 	)
-	(model "E:/Trung/Lib/3D/FB0805.STEP"
+	(model "${KICAD10_3DMODEL_DIR}/FB0805.STEP"
 		(offset
-			(xyz 0 0 1.1)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 90 -0 -0)
+			(xyz -90 -0 -0)
 		)
 	)
 )
