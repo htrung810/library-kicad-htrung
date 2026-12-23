@@ -1,0 +1,239 @@
+(footprint "Crystal 5032 2P SMD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "<b>2-SMD</b><p>5 x 3.2 mm")
+	(property "Reference" "REF**"
+		(at -0.127 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "4dbafca6-e9b7-4b60-8600-edd70a5b013a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal 5032 2P SMD"
+		(at 0.9906 2.5146 0)
+		(layer "F.Fab")
+		(uuid "d21b7cf8-4745-4077-9bf7-8cff90dd0ccc")
+		(effects
+			(font
+				(size 0.64 0.64)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e3d16c7-550a-433e-8d3f-e708946be689")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "caf6fc30-fc03-4304-8cb9-8acaf8ef7c89")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.7 -1.8)
+		(end 2.7 -1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a8aa81f4-6ef9-4719-a5d1-f1ddca9637c2")
+	)
+	(fp_line
+		(start -2.7 -1.5)
+		(end -2.7 -1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93f72ff9-dda2-4cab-9470-13bd36fc7343")
+	)
+	(fp_line
+		(start -2.7 1.8)
+		(end -2.7 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ecad6623-b3a7-411f-9d30-31757916e822")
+	)
+	(fp_line
+		(start -2.7 1.8)
+		(end 2.7 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63b0eb46-57df-476a-a556-f0ebb2cb0cab")
+	)
+	(fp_line
+		(start -0.4 0)
+		(end -0.7 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d879e9d4-6a5d-4ef2-82ca-8d295dd0e05c")
+	)
+	(fp_line
+		(start -0.4 0)
+		(end -0.4 -0.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ced555f5-3069-4b76-b466-e846a61c56e3")
+	)
+	(fp_line
+		(start -0.4 0.6)
+		(end -0.4 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6422a5e-1e91-4f25-ba90-190f40a5dace")
+	)
+	(fp_line
+		(start 0.4 -0.6)
+		(end 0.4 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8fe53af-47e0-4164-b528-28614fa70b8e")
+	)
+	(fp_line
+		(start 0.4 0)
+		(end 0.4 0.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a7130c6-8d0e-4cde-b266-8df358a4fe4c")
+	)
+	(fp_line
+		(start 0.4 0)
+		(end 0.7 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f98fb40-dcb1-4676-9649-edb1e898ddd0")
+	)
+	(fp_line
+		(start 2.7 -1.8)
+		(end 2.7 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d8f333f-3fb6-4d1d-b5a9-b5dc2c27a6a1")
+	)
+	(fp_line
+		(start 2.7 1.8)
+		(end 2.7 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a5b88eb-be1b-464d-a2b3-88d3b9339a89")
+	)
+	(fp_line
+		(start -2.5 -1.6)
+		(end -2.5 1.6)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4dc1e566-f1c9-4124-b1dd-912b4580d0f7")
+	)
+	(fp_line
+		(start -2.5 1.6)
+		(end 2.5 1.6)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "47afc813-f4ac-4cef-955a-1caa4689aba2")
+	)
+	(fp_line
+		(start 2.5 -1.6)
+		(end -2.5 -1.6)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9e81fb69-1221-4d35-96e3-5a3b700c570c")
+	)
+	(fp_line
+		(start 2.5 1.6)
+		(end 2.5 -1.6)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3bc12d2d-74f3-4a8a-bbe4-757a7727e087")
+	)
+	(pad "1" smd rect
+		(at -2 0)
+		(size 2 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "502e38c3-9cfe-4334-b5d7-5b1ffe90f188")
+	)
+	(pad "2" smd rect
+		(at 2 0)
+		(size 2 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "35931954-d713-4621-851a-33a9ac148c2d")
+	)
+	(embedded_fonts no)
+	(model "E:/Trung/Lib/3D/Crystal 5032 2P SMD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

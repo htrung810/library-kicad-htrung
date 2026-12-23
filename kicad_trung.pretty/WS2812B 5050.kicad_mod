@@ -1,4 +1,4 @@
-(footprint "WS2812B"
+(footprint "WS2812B 5050"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "111b17e9-52d4-4d5d-8487-c0d4e1f6f36d")
+		(uuid "c2b7e221-518a-4ecc-9573-2a741a03a36e")
 		(effects
 			(font
 				(size 1 1)
@@ -15,11 +15,11 @@
 			)
 		)
 	)
-	(property "Value" "WS2812B"
+	(property "Value" "WS2812B 5050"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "6dcf6095-27f2-4a9d-86df-a20b4d33bca3")
+		(uuid "b1eb8c04-72fe-494f-9924-50907c652b17")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "39aaf39a-678c-4080-af56-1bdc92fed2e9")
+		(uuid "7c0ec252-2526-4e56-8a96-86f5b31de4a2")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "90a872fb-a1e0-412d-9f90-fae58b8df6c0")
+		(uuid "2e5374b0-f74d-4c14-b199-d5128fcf15c3")
 		(effects
 			(font
 				(size 1 1)
@@ -62,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4d95bf4a-1dab-403f-bf16-d80a27cdf4fe")
+		(uuid "2443a2e1-bf6e-41a9-8f5d-c5a7d1aa68f7")
 	)
 	(fp_line
 		(start -2.5 -1.6)
@@ -72,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "96e52927-4aa3-4b67-949f-d7cfaab11dd1")
+		(uuid "3d1c529a-eb54-48e6-a562-3122df09e374")
 	)
 	(fp_line
 		(start -2.5 2.5)
@@ -82,7 +82,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3bd89fbd-d88a-4397-a014-aeae14299198")
+		(uuid "64147776-556f-40da-978a-7729725a10cb")
 	)
 	(fp_line
 		(start -1.6 -2.5)
@@ -92,7 +92,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4bb7046c-1a96-4236-90fb-7609ce16b523")
+		(uuid "7c3823c7-4749-49a0-afb3-ec538062d073")
 	)
 	(fp_line
 		(start 2.5 -2.5)
@@ -102,7 +102,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "83b3c5c1-11f2-4066-8532-b17d80415cd5")
+		(uuid "20d7c370-fdae-4c39-9d97-c94766ae9cb5")
 	)
 	(fp_line
 		(start 2.5 2.5)
@@ -112,7 +112,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "bb7312e9-8be2-4fda-95da-baa71fba89a9")
+		(uuid "73f3e588-5cf9-44d9-bfe5-89ae6cbe0240")
 	)
 	(fp_circle
 		(center 0 0)
@@ -123,7 +123,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "7706880e-b3fe-435d-b577-7c2f0609e044")
+		(uuid "2c53becb-98a2-4fee-880a-dbb70b5ddfc3")
 	)
 	(fp_circle
 		(center 3.2 3)
@@ -134,13 +134,13 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "431adeeb-1ef8-4d85-9594-2f6b7eb691e2")
+		(uuid "e6f25fd8-90f7-4750-a98b-36250d776623")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "ca5b3cfd-bac8-488b-9321-e525382daa6f")
+		(uuid "eb27534b-6c31-43f0-b88f-d186f288b4f6")
 		(effects
 			(font
 				(size 1 1)
@@ -153,28 +153,28 @@
 		(size 1.5 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "254e4962-f944-4706-8dee-ff5d87f6f5a3")
+		(uuid "4d345610-32b7-446e-a1f7-5afb639aeab3")
 	)
 	(pad "2-DOUT" smd rect
 		(at 2.45 -1.65)
 		(size 1.5 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "977158ee-19e5-49d5-b926-0eee7f96340b")
+		(uuid "b824a4f3-2e75-48ed-8a76-368e8c58f444")
 	)
 	(pad "3-GND" smd rect
 		(at -2.45 -1.65)
 		(size 1.5 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "a8a4baec-a2f8-46b5-99e3-339144e03ba1")
+		(uuid "9b22c2be-59d0-4bfe-b9ca-1f62aec64600")
 	)
 	(pad "4-DIN" smd rect
 		(at -2.45 1.65)
 		(size 1.5 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "ee214965-adb6-4b43-acaa-18753d494cd6")
+		(uuid "178d1747-8d1b-468c-bbb1-53bee08c6f5b")
 	)
 	(embedded_fonts no)
 	(model "E:/Trung/Lib/3D/WS2812B.step"
