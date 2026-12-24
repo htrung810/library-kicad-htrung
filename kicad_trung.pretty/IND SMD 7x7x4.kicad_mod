@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.5862 0)
 		(layer "F.SilkS")
-		(uuid "97f908b4-073e-4eed-a7cd-0565c34da96d")
+		(uuid "0f731500-b23d-46d2-ac07-ea79c835ca21")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "IND SMD 7x7x4"
 		(at 0 4.5862 0)
 		(layer "F.Fab")
-		(uuid "b6452fc5-af06-42a9-831b-b20d6280cd52")
+		(uuid "8c1e9be7-3246-4bf2-a346-72ed21005679")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eef5da79-1da6-4e72-b852-401851cadab1")
+		(uuid "7cb3c671-c4a7-40e7-b7d1-f91d8a3f1d82")
 		(effects
 			(font
 				(size 1 1)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b56db41e-f591-49e3-bbab-0043f01ae5b9")
+		(uuid "1eeeec69-a5d1-4c70-b237-8af9336f6c21")
 		(effects
 			(font
 				(size 1 1)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7c7bf5d5-0ffa-46d0-b3d3-dbdfd5574474")
+		(uuid "d92e46fa-e421-4eff-8b56-eabb0c5bb6ee")
 	)
 	(fp_line
 		(start -3.81 -2.0828)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d94cd142-2f3a-49e2-a837-2bdcce591894")
+		(uuid "3ab37534-a8c1-4fbd-b83b-3971ac6331be")
 	)
 	(fp_line
 		(start -3.81 3.81)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d901876e-687f-41f8-a6e0-69ebc0bb07a5")
+		(uuid "884b2789-c440-43f1-b015-4ff6d74d6c1e")
 	)
 	(fp_line
 		(start -3.81 3.81)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "212b901f-74d0-47c2-9e33-9466797c6a72")
+		(uuid "05ddfb1d-d979-4c9e-b471-968e28c563a2")
 	)
 	(fp_line
 		(start 3.81 -2.0828)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7153ca16-dbb5-41fa-ae7a-054e4028bf46")
+		(uuid "858d230f-9257-4595-b644-2fbd292d892b")
 	)
 	(fp_line
 		(start 3.81 3.81)
@@ -108,19 +108,19 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "02f0d78b-0d0e-4212-a282-2ee7c94a35dc")
+		(uuid "4473ce47-1344-4558-a366-115769fbe926")
 	)
 	(pad "1" smd rect
 		(at -2.8194 0 90)
 		(size 3.5052 2.2606)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "f5529907-4647-41eb-a1ed-42fba2656c0e")
+		(uuid "efba6c23-3587-4de5-98d8-c9e66e675f8f")
 	)
 	(pad "2" smd rect
 		(at 2.8194 0 90)
 		(size 3.5052 2.2606)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "1b16b1c9-92ca-4a0a-b880-e05c22a20578")
+		(uuid "2a261dbd-8de8-4a2f-9703-993e8441f445")
 	)
 	(embedded_fonts no)
 	(embedded_files
@@ -837,15 +837,15 @@
 			(checksum "3BA508850D5290FDA3620CDC23F6D7C2")
 		)
 	)
-	(model "E:/Trung/Lib/3D/IND SMD 7x7mm.STEP"
+	(model "${KICAD10_3DMODEL_DIR}/IND SMD 7x7mm.STEP"
 		(offset
-			(xyz 0.00008 0.00004 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -180)
+			(xyz -90 -0 -0)
 		)
 	)
 )

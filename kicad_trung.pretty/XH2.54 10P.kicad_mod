@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "98bee3b8-873b-45c0-9de7-f7e5f18a5545")
+		(uuid "7b94b157-b573-4d8c-9853-bd74307ea6f6")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1cba8ebe-d295-4a87-ad2e-01c6f7d0778a")
+		(uuid "74e1d512-c231-4cf9-a82b-90c2cc67eb8f")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eb69cb96-d2d3-4072-8e3e-faa89fe42019")
+		(uuid "2319d7c9-18f9-49af-8bab-7a61bfbea2da")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "baab6899-5cdb-4544-95f5-fd98fdb5bd8f")
+		(uuid "1cf8b919-4c63-4c0a-a779-35213ce050ea")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ba8a4258-892f-40d5-b0ca-2eafc357e4a6")
+		(uuid "9648e626-d64f-47a4-9d3b-3e259fd12d19")
 	)
 	(fp_line
 		(start -13.75 2.35)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f5df65f3-e0f7-4b61-bdad-35f1f5ed31fb")
+		(uuid "e1600a58-83ac-4d23-bd6b-823ded630669")
 	)
 	(fp_line
 		(start 13.65 -3.4)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "be00bbd6-6083-4f07-9997-ad2776d41652")
+		(uuid "05d56f5b-5736-42e1-9ab4-fc249bd047ba")
 	)
 	(fp_line
 		(start 13.65 2.35)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "32117d12-d7ef-4b48-97a0-f92bf9e35297")
+		(uuid "d0051333-7af4-48be-8e13-012e17e86297")
 	)
 	(fp_circle
 		(center 14.45 0)
@@ -105,7 +105,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "cdc91782-ea6c-4f3e-8400-9b6d55cb20b6")
+		(uuid "1ea5dbda-ee5d-4f27-8773-0dfdf3c1c913")
 	)
 	(fp_line
 		(start -14 -3.65)
@@ -115,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "7d981ac7-4a9c-43ed-ae33-339b01952400")
+		(uuid "0cdf0d84-5fe8-47f5-bdde-7840dbb5a7bd")
 	)
 	(fp_line
 		(start -14 2.6)
@@ -125,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "68d4773b-a80a-4928-afda-7ff8d92d0a8d")
+		(uuid "7d937cfa-051c-40b7-aeb4-dc29070a9f9f")
 	)
 	(fp_line
 		(start 13.9 -3.65)
@@ -135,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "60073e89-71ab-43c9-af64-1754dc7fde7d")
+		(uuid "875cf802-e3bd-4fcc-a144-afb65fbb500a")
 	)
 	(fp_line
 		(start 13.9 2.6)
@@ -145,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "21b29465-43f1-4225-a47b-7c7f4da1c6a7")
+		(uuid "50108390-12df-4750-90fe-baf098700685")
 	)
 	(fp_line
 		(start -13.75 -3.4)
@@ -155,7 +155,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "6ee4d2a8-7c26-41eb-bec5-0be0f090b397")
+		(uuid "1b64858e-d39b-4bda-aea3-84a2c54c04ce")
 	)
 	(fp_line
 		(start -13.75 2.35)
@@ -165,7 +165,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "a6436360-4cb9-4846-80eb-230920bb8561")
+		(uuid "81e36a40-a7ee-48ab-a816-570fe60f8219")
 	)
 	(fp_line
 		(start 13.65 -3.4)
@@ -175,7 +175,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "95d3663d-f60b-4a12-9bd9-c79881bc4f0d")
+		(uuid "60a6d74e-a99f-4ba6-b36d-effc1cf327d7")
 	)
 	(fp_line
 		(start 13.65 2.35)
@@ -185,7 +185,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "2af9a8bd-1a9a-4c3f-b9c0-122c5dd18d8c")
+		(uuid "64800544-9d0d-46e6-b70a-feca252c81d6")
 	)
 	(fp_circle
 		(center 14.45 0)
@@ -196,7 +196,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "2ea61466-fb91-493b-aa11-979a907f2591")
+		(uuid "d6cfa909-fd5d-4607-8ab0-3e7e38e10572")
 	)
 	(pad "1" thru_hole rect
 		(at 11.2 0)
@@ -205,7 +205,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "b5b2cb19-d036-419b-b05e-a28f88df3976")
+		(uuid "2f97b2f9-a915-48f1-b608-a8d8f79ca75e")
 	)
 	(pad "2" thru_hole circle
 		(at 8.7 0)
@@ -214,7 +214,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "efc4dd54-2a18-4bbb-8277-e364c2bee132")
+		(uuid "89410d36-2578-4ad0-90ee-7ce64d87bee0")
 	)
 	(pad "3" thru_hole circle
 		(at 6.2 0)
@@ -223,7 +223,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "557019d7-2ffe-495e-95f7-36ac853f2879")
+		(uuid "015c8289-d4e4-4b56-9982-be1f5238edf1")
 	)
 	(pad "4" thru_hole circle
 		(at 3.7 0)
@@ -232,7 +232,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "0c351051-6ba6-453c-9584-4bbd6ced942c")
+		(uuid "f9ec7e2f-191b-431d-abf6-b25174b3cdc8")
 	)
 	(pad "5" thru_hole circle
 		(at 1.2 0)
@@ -241,7 +241,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "11d34049-7279-4cfe-8681-30fc3300f77f")
+		(uuid "aa2eb03d-7977-4f7a-a5d2-2157485023cd")
 	)
 	(pad "6" thru_hole circle
 		(at -1.3 0)
@@ -250,7 +250,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "c0256f91-1e3c-42c7-9815-10f563cc7127")
+		(uuid "ef794783-a841-4ad8-b1af-00806cc559f9")
 	)
 	(pad "7" thru_hole circle
 		(at -3.8 0)
@@ -259,7 +259,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "fb23ee0d-e8ad-4e51-924f-f42b18c27b7d")
+		(uuid "663a90b8-f8fe-4a57-9159-49c1d6993477")
 	)
 	(pad "8" thru_hole circle
 		(at -6.3 0)
@@ -268,7 +268,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "47ce3f8b-52f6-4be1-9bab-ea47ceb27224")
+		(uuid "ff591a0f-f389-4702-bfba-6b38d7cd0f73")
 	)
 	(pad "9" thru_hole circle
 		(at -8.8 0)
@@ -277,7 +277,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "18a3553d-96cc-48b5-b30d-de9cfc69ddb6")
+		(uuid "97927b29-72c8-4f4a-a2c8-23691b49cdeb")
 	)
 	(pad "10" thru_hole circle
 		(at -11.3 0)
@@ -286,10 +286,10 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "ddd9b64a-336f-439e-9e95-7f9179881de5")
+		(uuid "b3a2a5d2-69f9-4a86-8a6c-fe7159d2bb3c")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/3D/XH2.54/XH2.54 10P.step"
+	(model "${KICAD10_3DMODEL_DIR}/XH2.54/XH2.54 10P.step"
 		(offset
 			(xyz 0 0.5 0)
 		)

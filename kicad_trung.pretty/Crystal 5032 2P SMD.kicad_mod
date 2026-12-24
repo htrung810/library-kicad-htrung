@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -0.127 -2.54 0)
 		(layer "F.SilkS")
-		(uuid "fa22cea7-f601-45e4-829f-4b9c066c0596")
+		(uuid "6f9d646a-a313-4e56-814b-143e7e1bb045")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -18,7 +18,7 @@
 	(property "Value" "Crystal 5032 2P SMD"
 		(at 0.9906 2.5146 0)
 		(layer "F.Fab")
-		(uuid "423b7784-6456-45f6-8868-3fb901e06558")
+		(uuid "c3ae5236-0122-4e08-b4d6-4b228ab733ec")
 		(effects
 			(font
 				(size 0.64 0.64)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "144d2fb1-467d-4aa6-9929-4ae90a3b8ac7")
+		(uuid "8f73e72e-6ae7-4dfc-95ba-dd2bbc9d762d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "341baf63-43f7-49c2-a762-75d4c52fb39c")
+		(uuid "fe86542c-7aef-4883-9f08-223b4b7cc4e6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c990b467-18a4-4a2f-87f8-b1684f7d70bb")
+		(uuid "b6991c66-8e9c-4620-ae35-40788b02129a")
 	)
 	(fp_line
 		(start -2.7 -1.5)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c68a1d84-0496-41f5-b340-70335a563b7e")
+		(uuid "ae214fe7-b11a-46ac-92cd-3c14cfa7dae7")
 	)
 	(fp_line
 		(start -2.7 1.8)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6829bd2b-ba85-45a4-b671-67bff1ce7a51")
+		(uuid "99bc45f8-45b2-42fb-ae7d-26dc132bb757")
 	)
 	(fp_line
 		(start -2.7 1.8)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ec7cc20b-fc80-4d57-b63b-8bb86cc2f48d")
+		(uuid "db322493-38d6-4f41-a041-c2950ec351cc")
 	)
 	(fp_line
 		(start -0.4 0)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "19f57654-f3dc-479b-b279-f55ea20787de")
+		(uuid "192057f7-f619-4b33-a4c9-0b6a1d69b305")
 	)
 	(fp_line
 		(start -0.4 0)
@@ -108,7 +108,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "985a7a00-d6dc-4120-8aa7-4eebbb178f01")
+		(uuid "5f57a95f-0ce3-4bd1-bbea-c5e68c031a6b")
 	)
 	(fp_line
 		(start -0.4 0.6)
@@ -118,7 +118,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "49dac6b8-7945-4a79-97ec-bf7e33c9663e")
+		(uuid "a2383742-ce1d-437f-a0a4-e07e5cc4c4bf")
 	)
 	(fp_line
 		(start 0.4 -0.6)
@@ -128,7 +128,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e38f9097-bc24-47ab-a65a-4b17567d1dc4")
+		(uuid "3715e36c-7563-471b-ba45-cd4d61680c3d")
 	)
 	(fp_line
 		(start 0.4 0)
@@ -138,7 +138,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "dc8adb3b-ae19-4897-85ce-67b5bd1b4b2a")
+		(uuid "9939052b-4494-4bfa-b311-3387b6ac97da")
 	)
 	(fp_line
 		(start 0.4 0)
@@ -148,7 +148,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d2647f7b-f796-498f-96e1-0f31b91920ef")
+		(uuid "90f131e5-c1d5-43d4-af82-f93c90d52f2e")
 	)
 	(fp_line
 		(start 2.7 -1.8)
@@ -158,7 +158,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b6780ff7-563c-4f76-ae69-7cc82208f21b")
+		(uuid "81a63f1d-3504-49e4-912b-bb815459ead1")
 	)
 	(fp_line
 		(start 2.7 1.8)
@@ -168,7 +168,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "63629426-32bb-4448-8a42-d904fb7df1eb")
+		(uuid "446beaee-d92f-425a-97bd-10501f3a7b74")
 	)
 	(fp_line
 		(start -2.5 -1.6)
@@ -178,7 +178,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "16978f67-2067-456f-b0f8-7071a95369c7")
+		(uuid "35eb68b2-e912-4880-8d12-c1c78f77b990")
 	)
 	(fp_line
 		(start -2.5 1.6)
@@ -188,7 +188,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e7f88525-6104-4a7a-b010-458542a9aa49")
+		(uuid "8154772e-fed4-4bad-a286-084e2988076c")
 	)
 	(fp_line
 		(start 2.5 -1.6)
@@ -198,7 +198,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "05fcea6e-91e7-4db3-a57b-2ac1842bd06b")
+		(uuid "1e1c637f-ab6c-4fb4-8ed1-adcccb37a6b7")
 	)
 	(fp_line
 		(start 2.5 1.6)
@@ -208,21 +208,21 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "882bb804-0cf8-430a-a92f-e34a9d503684")
+		(uuid "97baf852-b65e-4d42-9557-e312a126f8c4")
 	)
 	(pad "1" smd rect
 		(at -2 0)
 		(size 2 2.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "1bde9b83-989f-4b1c-9bcd-af6bde1463c8")
+		(uuid "23330efb-9ba9-46f9-88d1-5721ef5fc3c3")
 	)
 	(pad "2" smd rect
 		(at 2 0)
 		(size 2 2.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "505ec712-9424-4463-a257-392cc75dc218")
+		(uuid "24de9764-47b0-4f8f-9bd3-4f41900fd43a")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Crystal 5032 2P SMD.step"

@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "b4e75b4e-d63e-4922-a6a9-8ec167fdb4a8")
+		(uuid "34c86bf3-e442-40e6-babb-2fee7d5d67a1")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8eded25f-c3b1-4a90-bbfa-d2bec3e1b2cc")
+		(uuid "4c5ecf0c-da74-4791-a8a8-9ad8b7c2077e")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1ccdea96-6424-4395-9238-d5589bd7d43d")
+		(uuid "12fb9ae4-2237-49a0-9ec3-5f1c3c5e990a")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "10bf562e-c05e-4a28-b15c-cb716785bc0e")
+		(uuid "0ee40e78-0882-4296-b904-28b34c4d3d62")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "da7f97ef-3ed3-47bb-9fc9-3440ca3bce5d")
+		(uuid "ec92817c-4772-45b8-850c-f76f8297f0fd")
 	)
 	(fp_line
 		(start -3.75 2.35)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1aff5968-f6b6-44cd-b953-eb50d80aea12")
+		(uuid "7c448907-9761-453c-afe3-f12ccd881f15")
 	)
 	(fp_line
 		(start 3.65 -3.4)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "df8cfa6f-7462-4381-8481-fefcaa1906bf")
+		(uuid "acf1abf6-4c35-463d-b3fa-082f1093a992")
 	)
 	(fp_line
 		(start 3.65 2.35)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1201a35e-d523-4cd1-8a36-e86909b9e556")
+		(uuid "5daf1381-68af-4a4e-9b4f-7a9efa4322e1")
 	)
 	(fp_circle
 		(center 4.39 0)
@@ -105,7 +105,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "1e51858e-7924-4b4e-b577-9a428078296d")
+		(uuid "388489ab-8274-40dc-80ad-ecb156412881")
 	)
 	(fp_line
 		(start -4 -3.65)
@@ -115,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "748593ee-f76b-45b7-8362-759d8c1cf01c")
+		(uuid "7e986faf-d09c-4975-a30d-3088467b4eae")
 	)
 	(fp_line
 		(start -4 2.6)
@@ -125,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "08152e40-bf79-44b0-9e37-9730a9cdbc5d")
+		(uuid "19004dc2-8ef5-43fe-9aa5-cb84fd18a3ce")
 	)
 	(fp_line
 		(start 3.9 -3.65)
@@ -135,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "aeff785d-3dd9-41e9-9017-50909379aca6")
+		(uuid "7b60e9fe-a06c-4cca-bb14-c7beebc00452")
 	)
 	(fp_line
 		(start 3.9 2.6)
@@ -145,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "6695f6a2-c3dc-4848-abd5-bcb37e0e575c")
+		(uuid "26841449-259d-483b-be4e-66804fa1e9d6")
 	)
 	(fp_line
 		(start -3.75 -3.4)
@@ -155,7 +155,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "5686c09a-9081-407b-b404-845210762b08")
+		(uuid "f9bf7a3f-9ad6-4ff9-bb00-67d16c693e84")
 	)
 	(fp_line
 		(start -3.75 2.35)
@@ -165,7 +165,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "39b92ef7-c73e-4480-8553-3fafa4788e1f")
+		(uuid "fd80384e-7980-4335-b272-9142589566e4")
 	)
 	(fp_line
 		(start 3.65 -3.4)
@@ -175,7 +175,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ed9a0dd0-847c-4b71-8678-41e75a557590")
+		(uuid "a3fa6f0b-91a4-4000-b6da-cf1295a1dd6e")
 	)
 	(fp_line
 		(start 3.65 2.35)
@@ -185,7 +185,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "2a5f11b3-6226-417c-bc1c-2d4125ab7004")
+		(uuid "c681caed-7bd0-4b83-9926-4ac5fb8da829")
 	)
 	(fp_circle
 		(center 4.39 0)
@@ -196,7 +196,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "37823a3b-e2f6-4b9f-9de9-b43d38c52a86")
+		(uuid "d21ed6ca-613d-4c5c-bb6c-b254863f2fa4")
 	)
 	(pad "1" thru_hole rect
 		(at 1.2 0)
@@ -205,7 +205,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "475f363f-dfd1-4cfc-a1a6-405f057926dc")
+		(uuid "fd752023-3a80-496b-bcd0-a242bc74d241")
 	)
 	(pad "2" thru_hole circle
 		(at -1.3 0)
@@ -214,10 +214,10 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "e1a75458-664c-41ca-87e8-f355a553632c")
+		(uuid "e716051a-f296-4b79-b754-d24cf668a308")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/3D/XH2.54/XH2.54 2P.step"
+	(model "${KICAD10_3DMODEL_DIR}/XH2.54/XH2.54 2P.step"
 		(offset
 			(xyz 0 0.5 0)
 		)
