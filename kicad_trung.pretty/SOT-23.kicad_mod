@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0.3 0)
 		(layer "F.SilkS")
-		(uuid "7542634e-e507-4434-8165-17155eb4b980")
+		(uuid "522fa532-8ee1-450a-b1ef-f4bde07c8564")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "SOT-23"
 		(at 0 0.5 0)
 		(layer "F.Fab")
-		(uuid "1be3b239-6f2a-4e19-9b37-0c2c21ae7c2d")
+		(uuid "8af34c57-8d76-4638-ae16-0bee58d1615a")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5d659e9d-b7c1-4d2d-a529-74e9696edd1d")
+		(uuid "7559176d-f00e-4ed4-a8f4-d960295af935")
 		(effects
 			(font
 				(size 1 1)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c6848924-0d7b-4925-a31d-3c89e368677f")
+		(uuid "e1864dc5-51bf-4579-831b-bc078ffb910f")
 		(effects
 			(font
 				(size 1 1)
@@ -58,7 +58,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "0645e7b7-d46f-49c5-834f-c5b9a1d906cd")
+		(uuid "d8543028-c95a-44a6-a6a2-fcad6488103a")
 	)
 	(fp_line
 		(start -0.7 -1.3)
@@ -68,7 +68,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "613ac62b-3722-4f85-9223-ac7fb50551fd")
+		(uuid "95d0fe2c-112d-4066-9d59-a21cb907c7ce")
 	)
 	(fp_line
 		(start 1.5 -1.3)
@@ -78,7 +78,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "73dc2f3a-5e26-4484-935a-b6e4343daa8f")
+		(uuid "21e7ca17-26c1-48fe-bddf-18b7ddaa2891")
 	)
 	(fp_line
 		(start 1.5 -1.3)
@@ -88,7 +88,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "65676073-ca6c-4649-b4eb-f4361b6b8d73")
+		(uuid "d1fc1a11-bf1b-4c48-b244-a6ca5e4c481f")
 	)
 	(fp_circle
 		(center -0.78285 0.127)
@@ -99,25 +99,25 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "bc3d8e1f-346a-4be0-bc5a-dd6676a6830f")
+		(uuid "523ea532-a935-4385-84fe-16245c70c097")
 	)
 	(pad "1" smd rect
 		(at -0.96265 1.2446)
 		(size 0.85 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "4010333b-2a9c-48b2-b0a0-4af56261e9ab")
+		(uuid "da8aa88f-3238-4f27-9bff-788cc83f4ee9")
 	)
 	(pad "2" smd rect
 		(at 0.96265 1.25001)
 		(size 0.85 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "bf284749-afc9-4ce7-a5c8-c71ae131103d")
+		(uuid "d1ce41f4-9f68-486d-87c0-c39b56fe4850")
 	)
 	(pad "3" smd rect
 		(at -0.01774 -1.25001)
 		(size 0.85 1.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "2c0e5906-a154-4d70-94db-1e31305e162d")
+		(uuid "57121e31-1cc5-4966-9298-10764ed68cc1")
 	)
 	(embedded_fonts no)
 	(embedded_files
@@ -349,9 +349,9 @@
 			(checksum "DDA5362624AD80780753357FDE329979")
 		)
 	)
-	(model "E:/Trung/Lib/3D/SOT23.STEP"
+	(model "${KICAD10_3DMODEL_DIR}/SOT23.STEP"
 		(offset
-			(xyz 0.00259 -0.07612 0.008)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)

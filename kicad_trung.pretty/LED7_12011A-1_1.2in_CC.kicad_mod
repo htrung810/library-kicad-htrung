@@ -1,0 +1,307 @@
+(footprint "LED7_12011A-1_1.2in_CC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LED 7 đoạn 1.2 inch, 1 số, xanh lá, âm chung, 28.8x40.8x9.0 mm")
+	(tags "7segment LED display")
+	(property "Reference" "REF**"
+		(at 0 -21.9 0)
+		(layer "F.SilkS")
+		(uuid "abaf22a3-5bc3-454b-80bb-8bc12efc416a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "12011A-1"
+		(at 0 22 0)
+		(layer "F.Fab")
+		(uuid "f1cdea49-9940-419c-b6fd-7806e1019280")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b74613f-9149-446f-8440-3373d733f3c0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3df63f0f-b1be-489d-8411-830f2e52b198")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -14.4 -20.52)
+		(end 14.4 -20.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a8e94fd9-1103-45ff-bdc4-5bef1884780e")
+	)
+	(fp_line
+		(start -14.4 20.52)
+		(end 14.4 20.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "352e85b8-7f3d-434a-ae68-2018ffd0214f")
+	)
+	(fp_poly
+		(pts
+			(xy -6.38 17.78) (xy -7.18 17.38) (xy -7.18 18.18)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "6b727b66-a269-4321-9452-86e3261f1616")
+	)
+	(fp_rect
+		(start -14.5 -20.5)
+		(end 14.5 20.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "30b455cb-f646-4e1b-898f-c75b8a959f34")
+	)
+	(fp_rect
+		(start -14.4 -20.4)
+		(end 14.4 20.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7289928b-1c36-463e-a55f-72eae5310d8e")
+	)
+	(fp_circle
+		(center 9.8 13.9)
+		(end 11.2 13.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "05c1fc5a-aac6-4657-9f8f-6e99aa0f89de")
+	)
+	(fp_poly
+		(pts
+			(xy -10.9069 13.65) (xy -12.1424 12.15) (xy -10.2909 1.65) (xy -8.5264 0.15) (xy -7.2909 1.65) (xy -9.1424 12.15)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b1471c39-8e1f-4e1e-86de-30a3d14fb0fe")
+	)
+	(fp_poly
+		(pts
+			(xy -10.7833 13.8) (xy -9.0188 12.3) (xy 2.2812 12.3) (xy 3.5167 13.8) (xy 1.7522 15.3) (xy -9.5478 15.3)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2df7fdb4-3a92-4a03-a80f-c4c91fb86947")
+	)
+	(fp_poly
+		(pts
+			(xy -8.4736 -0.15) (xy -9.7091 -1.65) (xy -7.8576 -12.15) (xy -6.0931 -13.65) (xy -4.8576 -12.15)
+			(xy -6.7091 -1.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e47fb5bd-3279-41d7-b5ed-1e69d5019797")
+	)
+	(fp_poly
+		(pts
+			(xy -8.35 0) (xy -6.5855 -1.5) (xy 4.7145 -1.5) (xy 5.95 0) (xy 4.1855 1.5) (xy -7.1145 1.5)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "71ad04a5-3a06-42c7-bc46-6ba7a781ab6c")
+	)
+	(fp_poly
+		(pts
+			(xy -5.9167 -13.8) (xy -4.1522 -15.3) (xy 7.1478 -15.3) (xy 8.3833 -13.8) (xy 6.6188 -12.3) (xy -4.6812 -12.3)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7a402e88-bd06-4a26-9b4c-046b2968eefd")
+	)
+	(fp_poly
+		(pts
+			(xy 3.6931 13.65) (xy 2.4576 12.15) (xy 4.3091 1.65) (xy 6.0736 0.15) (xy 7.3091 1.65) (xy 5.4576 12.15)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c714889b-1b6d-4766-aa6f-49e2d128bcde")
+	)
+	(fp_poly
+		(pts
+			(xy 6.1264 -0.15) (xy 4.8909 -1.65) (xy 6.7424 -12.15) (xy 8.5069 -13.65) (xy 9.7424 -12.15) (xy 7.8909 -1.65)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f3c02a19-70cc-44bf-9bdc-e7e02b7ca97a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6ddae83a-8b88-407f-a1f5-41dbaeca5b2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -5.08 17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ec3f5b16-39f4-444b-8b6f-0e143bd98685")
+	)
+	(pad "2" thru_hole circle
+		(at -2.54 17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7f9ca8f5-15d8-4f5a-8609-9f396612b4ff")
+	)
+	(pad "3" thru_hole circle
+		(at 0 17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fc77142a-02c9-4ec3-a423-aadfb86adffb")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "77263f06-8591-4d46-8d47-289ffdd4b316")
+	)
+	(pad "5" thru_hole circle
+		(at 5.08 17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "482a8eda-d682-4fa7-883d-47691ae7e217")
+	)
+	(pad "6" thru_hole circle
+		(at 5.08 -17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b091763f-716f-40c0-a377-0cf0b5cb9bed")
+	)
+	(pad "7" thru_hole circle
+		(at 2.54 -17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b64dc9dc-f3e1-4a89-9088-0999c483cc3b")
+	)
+	(pad "8" thru_hole circle
+		(at 0 -17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e78aee96-69cd-4098-997f-f28986837089")
+	)
+	(pad "9" thru_hole circle
+		(at -2.54 -17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5859ac1b-7434-4f49-9013-57a470a00e75")
+	)
+	(pad "10" thru_hole circle
+		(at -5.08 -17.78)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "853161dd-27d4-44ba-9318-d102e14f6082")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/3D For Component/LED7_12011A-1_1.2in_CC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

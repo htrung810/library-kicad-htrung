@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0.04 -3.708 0)
 		(layer "F.SilkS")
-		(uuid "fab6bf34-1e29-42c6-a85f-b7eb954be05b")
+		(uuid "8db4bbce-c4db-4935-acc7-c247d743c391")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,7 +17,7 @@
 	(property "Value" "Led 5mm"
 		(at 0 4.5 0)
 		(layer "F.Fab")
-		(uuid "0418883a-dfb1-49f9-b696-1403aa6a3e0e")
+		(uuid "fd6d1d2b-e86e-41de-b4c7-5c7f887c7b25")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "719be4e1-f95c-4033-8a82-4f23eebf8f1c")
+		(uuid "b6ab35b8-2929-4121-ae66-84a30c980ee7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0183775a-019b-44b9-9e79-67fb5b6c8715")
+		(uuid "36697cd1-ec7c-4d33-99ab-5dfa64759374")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3e501034-cfe9-4592-84af-8de1bda511b3")
+		(uuid "f298c6a3-b806-4043-b1b2-86a0154da0c7")
 	)
 	(fp_arc
 		(start -2.5 -1.566)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4239afaa-8f2d-4ce0-9601-bae82b92bb27")
+		(uuid "d1ff9a73-9698-4290-8a49-fdf0429bea0c")
 	)
 	(fp_circle
 		(center -3.2 0)
@@ -79,7 +79,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "c818eb5d-7180-4dfc-911b-717d5cb0d3a1")
+		(uuid "7cb660c0-bf70-4d2d-a59a-7f211cfd5f9c")
 	)
 	(fp_line
 		(start -2.75 -1.64)
@@ -89,7 +89,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b77a6d23-400f-40b0-b635-914b9f21ea5f")
+		(uuid "0afcda06-3e50-4586-a889-13c68c4623b6")
 	)
 	(fp_arc
 		(start -2.75 -1.64)
@@ -100,7 +100,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d3e31a3d-4136-40a7-aa20-62bea000251c")
+		(uuid "4f8fd41f-3dc1-4acd-8514-e0441f24b92d")
 	)
 	(fp_line
 		(start -2.5 -1.566)
@@ -110,7 +110,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8a2b4a7d-f2ee-4781-8da0-f2a4d798fcea")
+		(uuid "e9c015c0-6bd6-45c5-84b3-c40e94ced4d2")
 	)
 	(fp_arc
 		(start -2.5 -1.566)
@@ -121,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "6e7dbefe-1251-4935-9b5e-b4ad9332d50f")
+		(uuid "684c9dd2-ecc1-4689-9258-7e7bbb8a1454")
 	)
 	(fp_circle
 		(center -3.2 0)
@@ -132,7 +132,20 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "acdb7084-672d-43ff-9c8b-1e3f64522232")
+		(uuid "6b79260a-ccb2-4dc1-93b3-900d35a5a38a")
+	)
+	(fp_text user "+"
+		(at 0.6 -1.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d88cba25-378d-4e12-8a20-e672ed1fde61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(pad "A" thru_hole circle
 		(at 1.27 0)
@@ -141,7 +154,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "71c4837a-7fac-4e70-a86b-ff1045fadf42")
+		(uuid "cd65a697-89d5-43c1-84eb-995bda5de440")
 	)
 	(pad "C" thru_hole rect
 		(at -1.27 0)
@@ -150,7 +163,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
-		(uuid "dea782ec-3064-40eb-be6e-85711a2fa9f6")
+		(uuid "2ffb85be-ba78-491f-9581-ecac3a0656fe")
 	)
 	(embedded_fonts no)
 	(model "D:/Library/library-kicad-htrung/3D/led 5mm.step"

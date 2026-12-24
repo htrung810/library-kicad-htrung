@@ -1,0 +1,444 @@
+(footprint "RF_nRF24L01P_PA_LNA_SMA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Module nRF24L01+ PA LNA, anten SMA, board 41x15.5 mm, cắm đế cái 2x4 P2.54 cao 8.5 mm")
+	(tags "nRF24L01 PA LNA SMA RF 2.4GHz")
+	(property "Reference" "REF**"
+		(at 3.81 3.6 0)
+		(layer "F.SilkS")
+		(uuid "91448ae4-936a-44a4-9559-b58d227411de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "nRF24L01+ PA LNA"
+		(at 3.81 5.2 0)
+		(layer "F.Fab")
+		(uuid "6b260ec3-8240-4501-a582-e3a32253ca25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5af23e02-023a-4dd6-a652-467b571d6fa5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f001825-a997-401c-a957-9f7f4c985851")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.06 -39.12)
+		(end 11.68 -39.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ab73b63-c2d2-4e6c-ab99-18f9ad58fa57")
+	)
+	(fp_line
+		(start -4.06 2.12)
+		(end -4.06 -39.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b42a490-a11c-4b64-b620-ba5864906a58")
+	)
+	(fp_line
+		(start -1.33 -3.87)
+		(end 8.95 -3.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7257f20-fae4-468c-8253-52fbc5d47e45")
+	)
+	(fp_line
+		(start -1.33 1.33)
+		(end -1.33 -3.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fdf568c5-768a-44c5-a87a-a41cf3ac4f22")
+	)
+	(fp_line
+		(start 8.95 -3.87)
+		(end 8.95 1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1c0466aa-1e58-4055-ace8-e2a3d02c36c1")
+	)
+	(fp_line
+		(start 8.95 1.33)
+		(end -1.33 1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf95e401-9e8f-470f-9ec0-fead165850f8")
+	)
+	(fp_line
+		(start 11.68 -39.12)
+		(end 11.68 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c98b310-996f-4c90-8f6f-815c0e5a5cd6")
+	)
+	(fp_line
+		(start 11.68 2.12)
+		(end -4.06 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38b8b861-2548-4d7a-a124-06ef68db8b31")
+	)
+	(fp_poly
+		(pts
+			(xy -1.6 0) (xy -2.5 -0.5) (xy -2.5 0.5)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3fce7fe8-d2d9-46c7-9d0d-35f99a4fcf97")
+	)
+	(fp_line
+		(start -4.44 -39.5)
+		(end -1.69 -39.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "104481b4-3ab0-4350-b3f9-25363c8c7eac")
+	)
+	(fp_line
+		(start -4.44 2.5)
+		(end -4.44 -39.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89095c79-f261-430d-a40e-6b15ad9813fb")
+	)
+	(fp_line
+		(start -1.69 -46.6)
+		(end 9.31 -46.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2a403ebe-6632-467b-bcbb-ae541ee41b4e")
+	)
+	(fp_line
+		(start -1.69 -39.5)
+		(end -1.69 -46.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a2341dc4-3660-435d-b1d1-059fe529f85f")
+	)
+	(fp_line
+		(start 9.31 -46.6)
+		(end 9.31 -39.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a7c71811-f937-48a7-91ac-b33a0145a6ba")
+	)
+	(fp_line
+		(start 9.31 -39.5)
+		(end 12.06 -39.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bbc562be-ff15-48e3-9e96-48ec8a84d0d4")
+	)
+	(fp_line
+		(start 12.06 -39.5)
+		(end 12.06 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38a2f225-3e83-4b98-890f-93c8bee992c4")
+	)
+	(fp_line
+		(start 12.06 2.5)
+		(end -4.44 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0044a11-cdbc-4c5e-b6ee-cc89e1a1f405")
+	)
+	(fp_line
+		(start -3.94 -39)
+		(end 11.56 -39)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27035ee1-d715-4e9b-b78c-5fe36b2ff688")
+	)
+	(fp_line
+		(start -3.94 2)
+		(end -3.94 -39)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b5a6d37f-fb95-404e-a837-307c0afee4bf")
+	)
+	(fp_line
+		(start 0.31 -37.5)
+		(end 7.31 -37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ff8812a-17cd-432f-9909-b68150e5482a")
+	)
+	(fp_line
+		(start 0.31 -30.5)
+		(end 0.31 -37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "afd2a2df-35b0-45f8-aaa6-0255b89e2f6f")
+	)
+	(fp_line
+		(start 0.635 -46.1)
+		(end 6.985 -46.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e602cf7b-de1c-45a8-b254-c12444d6d620")
+	)
+	(fp_line
+		(start 0.635 -37.5)
+		(end 0.635 -46.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5ed06adf-c13e-4f25-bcfe-40855b3558ff")
+	)
+	(fp_line
+		(start 6.985 -46.1)
+		(end 6.985 -37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b9625fa1-8585-45ad-957b-f46264ccd859")
+	)
+	(fp_line
+		(start 6.985 -37.5)
+		(end 0.635 -37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6622ccc6-08b7-420b-89ad-601405f62ab1")
+	)
+	(fp_line
+		(start 7.31 -37.5)
+		(end 7.31 -30.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "feff098a-e479-4a6e-9db1-c508981f4bcc")
+	)
+	(fp_line
+		(start 7.31 -30.5)
+		(end 0.31 -30.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2eb68528-789f-4a8c-a8ff-ddf9858a82f0")
+	)
+	(fp_line
+		(start 11.56 -39)
+		(end 11.56 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8e8b20fb-bb92-4951-a9c4-44ea1fa3e123")
+	)
+	(fp_line
+		(start 11.56 2)
+		(end -3.94 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9ea68f31-65dd-46d4-9fbf-01aebf2bfce3")
+	)
+	(fp_text user "SMA ^"
+		(at 3.81 -37 0)
+		(layer "F.SilkS")
+		(uuid "a6c12116-197d-4238-bc49-938cb73711b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.81 -18.5 0)
+		(layer "F.Fab")
+		(uuid "ea940a33-10f3-4b61-b2c0-d0a8029a0d03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a7de45d-56ab-4ec1-b6d4-e0c2ac622246")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9e2289dc-fe38-4a07-a1e6-5d3aee216376")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "486ca03f-302d-441a-9fdc-f90e74e7dc3f")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8461680d-bf9d-4f42-8a4c-09219d0f6931")
+	)
+	(pad "5" thru_hole circle
+		(at 5.08 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a4fd6416-2240-4733-8db2-3be5adcef932")
+	)
+	(pad "6" thru_hole circle
+		(at 5.08 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a55bdb4-3e60-484e-ae37-9ef412871a42")
+	)
+	(pad "7" thru_hole circle
+		(at 7.62 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "376d558f-1a59-44c5-a569-4ed23353f640")
+	)
+	(pad "8" thru_hole circle
+		(at 7.62 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f8fa5332-59c2-4304-a301-642ca27ebe19")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/3D For Component/RF_nRF24L01P_PA_LNA_SMA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

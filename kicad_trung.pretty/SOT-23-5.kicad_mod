@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at -0.078 -2.4964 0)
 		(layer "F.SilkS")
-		(uuid "16d85c71-51c1-453a-8649-d54c51726d51")
+		(uuid "a026d942-e420-4e08-a467-c2ed10c7f06b")
 		(effects
 			(font
 				(size 0.64 0.64)
@@ -17,7 +17,7 @@
 	(property "Value" "SOT-23-5"
 		(at 4.3924 2.4964 0)
 		(layer "F.Fab")
-		(uuid "51e3cccf-adba-44dd-82d4-ae737d59a59e")
+		(uuid "6f0d5133-890d-434a-88f6-f5b9edc58cee")
 		(effects
 			(font
 				(size 0.64 0.64)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "59a39592-925e-4b6e-a9d4-dd7ac180fce1")
+		(uuid "46e54d7f-1c1f-458d-bbf2-855417c63b15")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "47fd4b60-a040-4abb-aa75-28d3e7df303d")
+		(uuid "ff0be211-81ca-4873-993d-c3842c163940")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "2c7d7379-5f0a-4e7d-9ef1-129ba04eb637")
+		(uuid "87cceb9c-6412-49b9-b4ee-595a6cf13eff")
 	)
 	(fp_line
 		(start -2.11 -1.725)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "84cf0500-d222-42fd-89e0-8aa134766f93")
+		(uuid "5c3ac2fb-dc13-425b-a0da-f2dd6e93e8d7")
 	)
 	(fp_line
 		(start -2.11 1.725)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "a15365e8-e80b-47f4-a3a0-cd352bbf72d3")
+		(uuid "d94a2846-b4be-439b-86c1-08710f8bed81")
 	)
 	(fp_line
 		(start 2.11 -1.725)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "ba4c7506-1d36-4e7c-a826-19693dc9518e")
+		(uuid "28b16de8-7d2b-41f8-bb0d-425462fb82b6")
 	)
 	(fp_line
 		(start 2.11 1.725)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "6d1eeb0b-f593-40b4-8cac-33f559c9e974")
+		(uuid "367f26aa-032f-4a6f-9f29-1fa77eb47436")
 	)
 	(fp_line
 		(start -0.8 -1.475)
@@ -108,7 +108,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e27ccddd-59c9-43fd-93d1-9ad3d7bf6b9f")
+		(uuid "1d90f96f-04ed-40f5-b86d-a542dcb477fd")
 	)
 	(fp_line
 		(start -0.8 1.475)
@@ -118,7 +118,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ececf05e-fd22-4ac5-97eb-f6683c1f471d")
+		(uuid "2c4df4af-0813-4191-aaf3-33f5719111bc")
 	)
 	(fp_line
 		(start 0.8 -1.475)
@@ -128,7 +128,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "c364daff-cf67-4d5d-949d-12e953d5c99f")
+		(uuid "c8701890-1344-4f5b-9a49-72aae7f931c6")
 	)
 	(fp_line
 		(start 0.8 1.475)
@@ -138,7 +138,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "fc79dc26-cc87-4b3d-a11e-232f18c48623")
+		(uuid "4b8483ce-9ea0-46e7-b87a-62a24dcd74b4")
 	)
 	(fp_circle
 		(center -2.445 -0.95)
@@ -149,7 +149,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "fa73829f-642d-4fc0-8f47-215457d8a439")
+		(uuid "f2394374-a692-4d51-82ae-17d4c00ee8a4")
 	)
 	(pad "1" smd roundrect
 		(at -1.175 -0.95)
@@ -157,7 +157,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.125)
 		(solder_mask_margin 0.102)
-		(uuid "be571b99-3afb-44e8-8f72-eb7f39e0f311")
+		(uuid "adced519-b465-4467-b6d9-fb6c4a3dab64")
 	)
 	(pad "2" smd roundrect
 		(at -1.175 0)
@@ -165,7 +165,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.125)
 		(solder_mask_margin 0.102)
-		(uuid "74837a07-a989-4ab8-a0a6-7966d1404895")
+		(uuid "7d56f741-763b-41a1-b8c0-84126fe00198")
 	)
 	(pad "3" smd roundrect
 		(at -1.175 0.95)
@@ -173,7 +173,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.125)
 		(solder_mask_margin 0.102)
-		(uuid "467a22c8-bb95-407a-a464-ffba093d2184")
+		(uuid "908178d5-8a84-4c8e-beb9-27a4c999ae4b")
 	)
 	(pad "4" smd roundrect
 		(at 1.175 0.95)
@@ -181,7 +181,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.125)
 		(solder_mask_margin 0.102)
-		(uuid "5c24e5c3-d011-4222-90ef-239fcb6b51c5")
+		(uuid "db358df5-eb4d-461a-86e9-ce228ddf4069")
 	)
 	(pad "5" smd roundrect
 		(at 1.175 -0.95)
@@ -189,10 +189,10 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.125)
 		(solder_mask_margin 0.102)
-		(uuid "c882cddf-6db1-4e1b-872c-315f923e7945")
+		(uuid "fdfeb19f-1101-4dca-aed7-fe2f648fe51f")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/Kicad/3D/SOT23-5.step"
+	(model "${KICAD10_3DMODEL_DIR}/SOT23-5.step"
 		(offset
 			(xyz 0 0 0)
 		)

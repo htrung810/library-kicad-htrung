@@ -7,7 +7,7 @@
 		(at 0 0.75 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "28e622cb-662b-4d03-8928-f512bbf70b6b")
+		(uuid "f14f5012-18ec-4f87-b730-cb8dcb24d548")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "d5621402-f391-4f03-bb1e-27cbeeddc8b8")
+		(uuid "4407d919-8888-4069-a059-38db6ed6a618")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6565c9a5-976b-451f-ac28-db44dc71b228")
+		(uuid "e7005c3a-f856-43c3-9523-f58ad6ce93aa")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "77cde327-342e-4784-9dee-6d0bdf3ce507")
+		(uuid "3c6e7c76-8055-41ca-b02c-72ebc007e565")
 		(effects
 			(font
 				(size 1 1)
@@ -62,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d37be504-16a1-4400-8506-d4c08f4c2efb")
+		(uuid "4ac1a390-94a3-4306-8594-590ea12f53f8")
 	)
 	(fp_line
 		(start -10.24979 13.17076)
@@ -72,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b82dcd45-ff7f-4979-a3e8-1ae17be1fc4d")
+		(uuid "82ea4b22-6dc6-43d8-b6ff-93b983f2f265")
 	)
 	(fp_line
 		(start -10.23963 -4.8292)
@@ -82,7 +82,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "12b2eb2f-809c-4635-9cbc-3ef45e66a86e")
+		(uuid "4d9ba8bb-7ed5-40f6-b0af-56a90e8e028a")
 	)
 	(fp_line
 		(start 10.2602 13.17076)
@@ -92,13 +92,13 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f8197a3f-548d-4c84-9fdf-9fea2780a021")
+		(uuid "ef4137d5-1d9b-4674-93a2-cef78f1a08c4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 4.75 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "68b56227-3ba2-4625-9e22-6a73687b126b")
+		(uuid "fcc99b83-c5f2-495e-8cb2-cb46f69574b8")
 		(effects
 			(font
 				(size 1 1)
@@ -114,7 +114,7 @@
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a0b77f6e-c65c-404c-a7ef-8e4229595468")
+		(uuid "948cb0b4-da66-482d-8585-cc25e27db564")
 	)
 	(pad "2" thru_hole oval
 		(at -4.75001 -0.47996 180)
@@ -124,12 +124,12 @@
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f6a2bc7a-968f-4f48-a5a6-efd6e90389e8")
+		(uuid "f1157771-5e67-4a96-8fd2-90dcd8791b67")
 	)
 	(embedded_fonts no)
-	(model "E:/Trung/Lib/3D/TerminalBlock_HB9500/HB9500_01x02_P9.50mm.step"
+	(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_HB9500/HB9500_01x02_P9.50mm.step"
 		(offset
-			(xyz -4.8 -4.3 0)
+			(xyz -5 -5 0)
 		)
 		(scale
 			(xyz 1 1 1)
