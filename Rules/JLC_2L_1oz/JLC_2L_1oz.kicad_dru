@@ -1,0 +1,46 @@
+(version 1)
+
+# JLCPCB, FR-4 2 lop, dong 1 oz, phay canh. Nguon: jlcpcb.com/capabilities/pcb-capabilities, tra 25/12/2026.
+# File nay chi chua phan Constraints cua Board Setup khong dat duoc. Rule nam sau duoc uu tien hon.
+
+# Vanh dong chan xuyen lo: JLC toi thieu 0,18. Lo duoi 0,4 mm (via tan nhiet trong footprint) tinh nhu via.
+(rule "JLC vanh dong chan xuyen lo 0.18"
+	(constraint annular_width (min 0.18mm))
+	(condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.4mm"))
+
+# JLC khuyen vanh dong tu 0,25. Chi canh bao.
+(rule "JLC nen co vanh dong tu 0.25"
+	(severity warning)
+	(constraint assertion "A.Size_X >= A.Hole_Size_X + 0.5mm && A.Size_Y >= A.Hole_Size_Y + 0.5mm")
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.4mm"))
+
+# Mep lo chan toi mep lo chan: 0,45. Via dung muc 0,25 trong Constraints (JLC 0,2).
+(rule "JLC lo chan toi lo chan 0.45"
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Hole_Size_X >= 0.4mm && B.Hole_Size_X >= 0.4mm"))
+
+# Lo chan ma dong toi dong khac net: JLC toi thieu 0,28, khuyen 0,35.
+(rule "JLC lo chan toi dong 0.28"
+	(constraint hole_clearance (min 0.28mm))
+	(condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.4mm"))
+
+# Lo khong ma: toi thieu 0,5.
+(rule "JLC lo khong ma 0.5"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Pad_Type == 'NPTH, mechanical'"))
+
+# Ranh: co ma toi thieu 0,5, khong ma toi thieu 1,0.
+(rule "JLC ranh ma dong 0.5"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y"))
+(rule "JLC ranh khong ma 1.0"
+	(constraint hole_size (min 1.0mm))
+	(condition "A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X != A.Hole_Size_Y"))
+
+# Chu va net in cach pad 0,15. Chi canh bao. Bo qua net in cua chinh footprint do (JLC tu cat phan de len pad).
+(rule "JLC chu in toi pad 0.15"
+	(severity warning)
+	(constraint silk_clearance (min 0.15mm))
+	(condition "(A.Type == 'Pad' || B.Type == 'Pad') && A.Parent != B.Parent"))
+
+# Het file. Giu dong nay o cuoi.

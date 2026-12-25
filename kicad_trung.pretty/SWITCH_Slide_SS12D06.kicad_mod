@@ -1,0 +1,424 @@
+(footprint "SWITCH_Slide_SS12D06"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Công tắc gạt SS-12D06 SPDT chân cong 90°, thân 12.7x6.4 mm cao 6.7 mm, chân bước 4.7 mm, gốc ở chân 2, cần gạt hướng +Y")
+	(tags "SS12D06 SS-12D06 slide switch SPDT right angle")
+	(property "Reference" "REF**"
+		(at 0 -2.9 0)
+		(layer "F.SilkS")
+		(uuid "a6242ea4-dc73-48a2-ad16-a5ecacc0a168")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SS12D06"
+		(at 0 2.875 0)
+		(layer "F.Fab")
+		(uuid "815a2e28-1e59-4db4-ac57-88ef12617b22")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7c58ec6-1ff1-4539-bcb7-7b61cffca7cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69660131-1c90-4952-b90d-185e1694f02d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.55 3.95)
+		(end 6.55 3.95)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7901e37e-6e44-4749-83c0-63b6a1ca08b3")
+	)
+	(fp_line
+		(start -6.55 10.05)
+		(end -6.55 3.95)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6516c7c5-f25d-40a4-9e2e-3e0157f0c6eb")
+	)
+	(fp_line
+		(start 6.55 3.95)
+		(end 6.55 10.05)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40c5541c-d7f7-429d-9763-485ce1e75e8f")
+	)
+	(fp_poly
+		(pts
+			(xy -6.15 0) (xy -7.05 -0.5) (xy -7.05 0.5)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d20f1da1-dd11-4d67-a913-771adfec8fc6")
+	)
+	(fp_line
+		(start -8.35 10.55)
+		(end 8.35 10.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "714fdbca-cc0d-4b5d-a1be-bd8fcc76e08f")
+	)
+	(fp_line
+		(start -6.75 -1.85)
+		(end 6.75 -1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8952309d-bfe7-43da-941b-d1b2b996c276")
+	)
+	(fp_line
+		(start -6.75 10.8)
+		(end -6.75 -1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "36cc9bba-d329-447a-b93d-64c15e216d76")
+	)
+	(fp_line
+		(start -3.3 10.8)
+		(end -6.75 10.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf908965-a3a6-47a8-a146-f11460eda6af")
+	)
+	(fp_line
+		(start -3.3 15.8)
+		(end -3.3 10.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "76a3b272-706b-47f3-8c9e-2c369b84a1b1")
+	)
+	(fp_line
+		(start 3.3 10.8)
+		(end 3.3 15.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e7eff0d4-7ab8-4997-9569-470b17b648ba")
+	)
+	(fp_line
+		(start 3.3 15.8)
+		(end -3.3 15.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "77c5bd51-7db4-48ba-a924-7d5e94ce8303")
+	)
+	(fp_line
+		(start 6.75 -1.85)
+		(end 6.75 10.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd469302-7ce0-452a-982c-c7de3c4e3e11")
+	)
+	(fp_line
+		(start 6.75 10.8)
+		(end 3.3 10.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4211d990-e55e-494e-a44e-e945e263e299")
+	)
+	(fp_line
+		(start -6.35 4.15)
+		(end 6.35 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "086eb571-60c4-4ed0-822f-bd87378f5b4d")
+	)
+	(fp_line
+		(start -6.35 10.55)
+		(end -6.35 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "df0dd30c-660a-44ec-ab64-72e81ae69265")
+	)
+	(fp_line
+		(start -5.1 -0.65)
+		(end -4.3 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e0c3fa8-4cb4-4365-a30f-1c3b5fcc99d0")
+	)
+	(fp_line
+		(start -5.1 4.15)
+		(end -5.1 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "20840ddc-ba5d-4f5a-8b46-d0a852e8c487")
+	)
+	(fp_line
+		(start -4.3 -0.65)
+		(end -4.3 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87fe41b1-2ea0-43fc-be64-d844ec5826e8")
+	)
+	(fp_line
+		(start -3.05 10.55)
+		(end -3.05 15.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51f96815-465c-45c8-a1d6-b74082060c8b")
+	)
+	(fp_line
+		(start -3.05 15.55)
+		(end 0.85 15.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "09ca7c4d-ed8a-44d4-b848-587d32618467")
+	)
+	(fp_line
+		(start -0.4 -0.65)
+		(end 0.4 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd1aba66-2dca-45b9-b95d-1f9e03d684fe")
+	)
+	(fp_line
+		(start -0.4 4.15)
+		(end -0.4 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b3060c08-e94a-4dc9-a7c8-16e123d1f8d5")
+	)
+	(fp_line
+		(start 0.4 -0.65)
+		(end 0.4 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d04a0551-335a-4d5d-80eb-f3799b0346ce")
+	)
+	(fp_line
+		(start 0.85 15.55)
+		(end 0.85 10.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f632887-43d9-41e9-b5a9-7bf65b703d33")
+	)
+	(fp_line
+		(start 0.85 15.55)
+		(end 3.05 15.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55c49383-33e2-4034-8dde-9a16f039ae41")
+	)
+	(fp_line
+		(start 3.05 15.55)
+		(end 3.05 10.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "23453e07-a27c-4416-9032-5cd6e35791c7")
+	)
+	(fp_line
+		(start 4.3 -0.65)
+		(end 5.1 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b2c3a8b-6edb-42a6-bbc3-334920085c15")
+	)
+	(fp_line
+		(start 4.3 4.15)
+		(end 4.3 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dcd15e4b-dfd6-4253-80b5-e7bef946087e")
+	)
+	(fp_line
+		(start 5.1 -0.65)
+		(end 5.1 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eef3ae33-c414-42da-bba2-71bf3635dfa5")
+	)
+	(fp_line
+		(start 6.35 4.15)
+		(end 6.35 10.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "44795c17-119e-4213-ba52-ab4be194a4bf")
+	)
+	(fp_line
+		(start 6.35 10.55)
+		(end -6.35 10.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e2df7a5a-ffe8-4469-a5d3-d5d9a33fd2a3")
+	)
+	(fp_text user "PCB EDGE"
+		(at 0 9.75 0)
+		(layer "Dwgs.User")
+		(uuid "800dcfba-854b-410c-a535-4aac7e58d518")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7.35 0)
+		(layer "F.Fab")
+		(uuid "5f3cff12-e8c9-4611-991a-11ed5765c135")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -4.7 0)
+		(size 2.2 3.2)
+		(drill oval 1.2 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "456713dd-7e2e-4b9f-80a2-78d94b8149c2")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 2.2 3.2)
+		(drill oval 1.2 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cc6ba57a-12f5-42a0-8a38-9e6486738f7a")
+	)
+	(pad "3" thru_hole oval
+		(at 4.7 0)
+		(size 2.2 3.2)
+		(drill oval 1.2 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "886fe865-e38a-4ea3-8a17-23a18b46362a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/SW_Slide_SS12D06_SPDT_Angled.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
